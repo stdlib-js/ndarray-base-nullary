@@ -91,7 +91,7 @@
     "@stdlib/ndarray-tensor0d-float64": "github:stdlib-js/ndarray-tensor0d-float64#main",
     "@stdlib/random-array-discrete-uniform": "^0.2.2",
     "@stdlib/random-base-discrete-uniform": "^0.2.2",
-    "@stdlib/string-format": "^0.2.3",
+    "@stdlib/error-tools-fmtprodmsg": "^0.2.3",
     "@stdlib/string-replace": "^0.2.3",
     "@stdlib/string-substring-after": "^0.2.3",
     "@stdlib/string-substring-before": "^0.2.3",
